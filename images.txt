@@ -15,6 +15,7 @@
 #kylin87/paddle-ocr:4.0
 #kylin87/paddle-ocr:4.0-hpi
 #kylin87/paddle-ocr:4.1-hpi
+#kylin87/paddle-ocr:4.2-hpi
 kylin87/paddle-ocr:4.2-hpi
 #elasticdump/elasticsearch-dump
 #支持私库11
