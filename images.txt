@@ -14,7 +14,8 @@
 #kylin87/paddle-ocr:3.3
 #kylin87/paddle-ocr:4.0
 #kylin87/paddle-ocr:4.0-hpi
-kylin87/paddle-ocr:4.1-hpi
+#kylin87/paddle-ocr:4.1-hpi
+kylin87/paddle-ocr:4.2-hpi
 #elasticdump/elasticsearch-dump
 #支持私库11
 #k8s.gcr.io/kube-state-metrics/kube-state-metrics:v2.0.0
